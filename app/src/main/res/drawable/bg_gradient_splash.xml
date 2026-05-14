@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Gradient background used on Splash, Sign-in and Sign-up screens -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <gradient
+        android:angle="270"
+        android:startColor="#D8895E"
+        android:endColor="#F5E6D8"
+        android:type="linear" />
+</shape>

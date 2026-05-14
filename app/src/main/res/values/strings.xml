@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DINAMIS</string>
+
+    <!-- Splash Screen -->
+    <string name="splash_title">DINAMIS</string>
+    <string name="splash_subtitle">Your smart task management</string>
+
+    <!-- Sign In Screen -->
+    <string name="sign_in_title">Welcome back</string>
+    <string name="sign_in_subtitle">Sign in to continue managing your tasks.</string>
+    <string name="hint_username">Username</string>
+    <string name="hint_password">Password</string>
+    <string name="btn_sign_in">Sign in</string>
+    <string name="link_sign_up">Don\'t have an account? Sign up</string>
+
+    <!-- Sign Up Screen -->
+    <string name="sign_up_title">Create account</string>
+    <string name="sign_up_subtitle">Set up your DINAMIS account in less than a minute.</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_confirm_password">Confirm Password</string>
+    <string name="btn_create_account">Create account</string>
+    <string name="link_sign_in">Already have an account? Sign in</string>
+
+    <!-- Task Screen -->
+    <string name="tasks_title">Tasks</string>
+    <string name="chip_all">All</string>
+    <string name="chip_completed">Completed</string>
+    <string name="chip_pending">Pending</string>
+    <string name="chip_today">Today only</string>
+
+    <!-- Add Task Bottom Sheet -->
+    <string name="add_task_title">Add task</string>
+    <string name="add_task_subtitle">Stay in context while capturing the task details.</string>
+    <string name="hint_task_title">Task title</string>
+    <string name="hint_description">Description (optional)</string>
+    <string name="hint_date">mm/dd/yyyy</string>
+    <string name="btn_save_task">Save task</string>
+    <string name="btn_cancel">Cancel</string>
+
+    <!-- Edit Task -->
+    <string name="edit_task_title">Edit task</string>
+    <string name="btn_update_task">Update task</string>
+
+    <!-- Profile Screen -->
+    <string name="profile_title">Profile</string>
+    <string name="label_username">Username</string>
+    <string name="label_email">Email</string>
+    <string name="edit_profile">Edit profile</string>
+    <string name="edit_title">Edit</string>
+    <string name="edit_subtitle">Edit Username and Email</string>
+    <string name="btn_ok">OK</string>
+    <string name="btn_cancel_text">Cancel</string>
+    <string name="btn_sign_out">Sign Out</string>
+
+    <!-- About Screen -->
+    <string name="about_title">About</string>
+    <string name="developer_profile_label">DINAMIS developer profile</string>
+    <string name="developer_name">Thimira Pathum</string>
+    <string name="student_number">2023t01848</string>
+
+    <string name="label_name">Name</string>
+    <string name="label_student_no">Student no.</string>
+    <string name="label_personal_statement">Personal Statement</string>
+    <string name="label_release_version">Release Version</string>
+    <string name="release_version">1.0</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_tasks">Tasks</string>
+    <string name="nav_profile">Profile</string>
+    <string name="nav_about">About</string>
+
+    <!-- General -->
+    <string name="back">Back</string>
+</resources>

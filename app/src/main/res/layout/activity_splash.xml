@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ====================================================================
+     activity_splash.xml — Splash Screen Layout
+     Shows the app logo, title "DINAMIS", and subtitle centered on a
+     gradient background. Auto-navigates to Sign-in after 2 seconds.
+     ==================================================================== -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient_splash">
+
+    <!-- Centered content: logo + title + subtitle -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <!-- Logo with white rounded background -->
+        <FrameLayout
+            android:layout_width="192dp"
+            android:layout_height="192dp"
+            android:background="@drawable/bg_logo_rounded"
+            android:elevation="4dp">
+
+            <ImageView
+                android:layout_width="160dp"
+                android:layout_height="160dp"
+                android:layout_gravity="center"
+                android:contentDescription="DINAMIS Logo"
+                android:scaleType="fitCenter"
+                android:src="@drawable/dinamis_logo" />
+        </FrameLayout>
+
+        <!-- App Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:fontFamily="sans-serif-black"
+            android:text="@string/splash_title"
+            android:textAllCaps="true"
+            android:textColor="@color/on_surface"
+            android:textSize="32sp" />
+
+        <!-- Subtitle -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:fontFamily="sans-serif"
+            android:text="@string/splash_subtitle"
+            android:textColor="@color/darker_muted_brown"
+            android:textSize="16sp" />
+
+
+
+    </LinearLayout>
+</FrameLayout>

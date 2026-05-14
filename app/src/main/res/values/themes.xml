@@ -1,0 +1,71 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- ============================================================ -->
+    <!-- Base Theme: Material 3, No Action Bar, Terracotta palette    -->
+    <!-- ============================================================ -->
+    <style name="Base.Theme.Dinamis" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Primary color (Terracotta) -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@color/on_primary</item>
+
+        <!-- Surface & background -->
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/on_surface</item>
+        <item name="colorSurfaceVariant">@color/surface_variant</item>
+        <item name="colorOutline">@color/outline</item>
+        <item name="colorOutlineVariant">@color/outline_variant</item>
+
+        <!-- Error -->
+        <item name="colorError">@color/error</item>
+        <item name="colorErrorContainer">@color/error_container</item>
+
+        <!-- Window background -->
+        <item name="android:windowBackground">@color/surface</item>
+        <item name="android:statusBarColor">@color/transparent</item>
+        <item name="android:navigationBarColor">@color/surface</item>
+    </style>
+
+    <!-- Final app theme -->
+    <style name="Theme.Dinamis" parent="Base.Theme.Dinamis" />
+
+    <!-- Splash screen theme: full-screen, no action bar -->
+    <style name="Theme.Dinamis.Splash" parent="Base.Theme.Dinamis">
+        <item name="android:windowFullscreen">true</item>
+    </style>
+
+    <!-- ============================================================ -->
+    <!-- Pill-shaped Button style (100 dp corner radius)              -->
+    <!-- ============================================================ -->
+    <style name="PillButton" parent="Widget.Material3.Button">
+        <item name="cornerRadius">100dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="backgroundTint">@color/primary</item>
+        <item name="android:textColor">@color/on_primary</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+    </style>
+
+
+
+    <!-- ============================================================ -->
+    <!-- Text Input style (56 dp height, 4 dp corner radius)         -->
+    <!-- ============================================================ -->
+    <style name="DinamisTextInput" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">4dp</item>
+        <item name="boxCornerRadiusTopEnd">4dp</item>
+        <item name="boxCornerRadiusBottomStart">4dp</item>
+        <item name="boxCornerRadiusBottomEnd">4dp</item>
+        <item name="boxStrokeColor">@color/outline</item>
+        <item name="hintTextColor">@color/darker_muted_brown</item>
+        <item name="android:textColorHint">@color/darker_muted_brown</item>
+    </style>
+
+
+
+    <!-- Circular image shape for profile pictures -->
+    <style name="CircleImage" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+</resources>
